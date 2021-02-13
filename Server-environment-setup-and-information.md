@@ -3,6 +3,7 @@
 2. Create a python virtual environment `python3 -m venv epr-env`
 3. Activate the virtual environment:
    - Windows: `epr-env\Scripts\activate`
+      - Note: If you're using PowerShell you have to [enable scripts](https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts).
    - Linux & MacOS: `source env/bin/activate`
 4. Install dependencies `pip3 install -r requirements.txt`
 5. Go to the **epr** folder: `cd epr`
