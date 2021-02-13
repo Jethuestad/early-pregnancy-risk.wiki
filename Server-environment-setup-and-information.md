@@ -5,8 +5,9 @@
    - Windows: `epr-env\Scripts\activate`
    - Linux & MacOS: `source env/bin/activate`
 4. Install dependencies `pip3 install -r requirements.txt`
-5. Synchronize the database `python3 manage.py migrate`
-6. The environment should now be working
+5. Go to the **epr** folder: `cd epr`
+6. Synchronize the database `python3 manage.py migrate`
+7. The environment should now be working
 
 
 ### Endpoints
