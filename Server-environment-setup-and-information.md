@@ -8,7 +8,7 @@
 4. Install dependencies `pip3 install -r requirements.txt`
 5. Go to the **epr** folder: `cd epr`
 6. Synchronize the database `python3 manage.py migrate`
-7. The environment should now be working
+7. The environment should now be working, use `python3 manage.py runserver` to start the server.
 
 
 ### Endpoints
