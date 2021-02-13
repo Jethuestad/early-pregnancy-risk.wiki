@@ -18,9 +18,11 @@ Communication to the server is done by sending requests to various endpoints.
 
 ### Exceptions
 We utilize custom exceptions on a granular level in order to make debugging easier
-- **400**
-    - bad_json_exception
-
+| Status Code  | Status Name | Status Message  | Extra detail  |
+|---|---|---|---|
+|  400 | Bad JSON Exception  |  Ill-formated JSON! Please reformat and try again | Could not parse JSON  |
+|  405 |  Method Not Allowed |  Expected {} method but got {} method instead |   |
+| 500  | Internal Server Error  | Unexpected Error  | Used for otherwise uncaught exceptions  |
 
 ### Useful links
 * [Django Documentation](https://docs.djangoproject.com/en/3.1/)
