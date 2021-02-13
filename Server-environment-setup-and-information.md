@@ -9,6 +9,19 @@
 6. The environment should now be working
 
 
+### Endpoints
+Communication to the server is done by sending requests to various endpoints.
+- **/calculate/**
+   - Methods: **POST**
+   - Request body: JSON **Mer info snart**
+   - Response body: JSON **Mer info snart**
+
+### Exceptions
+We utilize custom exceptions on a granular level in order to make debugging easier
+- **400**
+    - bad_json_exception
+
+
 ### Useful links
 * [Django Documentation](https://docs.djangoproject.com/en/3.1/)
 * [What is a REST API?](https://en.wikipedia.org/wiki/Representational_state_transfer)
