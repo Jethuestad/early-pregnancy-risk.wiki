@@ -4,7 +4,7 @@
 ### How is the risk score calculated?
    Users must answer different questions relating to their habits, health, and other relevant factors. Each question alternative has a score associated with it. All of the scores are then summed up, which yields the risk score.
 
-## What factors do we measure
+## Which factors do we measure
 
 - Age – 15 to 50 years ( < 25 – 0 points, 26-35 – 4points, >35  – 6 points)
 
