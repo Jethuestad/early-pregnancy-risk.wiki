@@ -3,7 +3,6 @@
 * [[Server Setup|Server-environment-setup-and-information]]
 * [[Client Setup|Client-environment-setup-and-information]]
 
-***
 #### Calulating risk scores
 * [[Risk score calulations|Risk-Score-Calculations]]
 
