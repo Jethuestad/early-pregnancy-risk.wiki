@@ -4,6 +4,10 @@
 * [[Client Setup|Client-environment-setup-and-information]]
 
 ***
+#### Calulating risk scores
+* [[Risk score calulations|Risk-Score-Calculations]]
+
+***
 
 ### Further information
 * https://riskscore.diabetes.org.uk/start
