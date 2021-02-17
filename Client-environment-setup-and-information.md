@@ -1,9 +1,8 @@
 ### Setting up development environment
 #### Prerequisites
 * [Node.js](https://nodejs.org/en/)
-* npm or Yarn 
 
-#### npm
+#### Installation
 1. `npm install -g expo-cli`
 2. `cd ./early-pregnancy-risk/client/src/EarlyPregnancyRisk/`
 3. `npm install` 
