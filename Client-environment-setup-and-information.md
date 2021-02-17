@@ -3,10 +3,11 @@
 * [Node.js](https://nodejs.org/en/)
 
 #### Installation
-1. `npm install -g expo-cli`
-2. `cd ./early-pregnancy-risk/client/src/EarlyPregnancyRisk/`
-3. `npm install` 
-4. `npm start` / `expo start`
+1. `npm install`
+2.`npm install -g expo-cli`
+3. `cd ./early-pregnancy-risk/client/src/EarlyPregnancyRisk/`
+4. `npm install` 
+5. `npm start` / `expo start`
 
 [More information here](https://reactnative.dev/docs/environment-setup)
 
