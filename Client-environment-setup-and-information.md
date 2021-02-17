@@ -3,7 +3,7 @@
 * [Node.js](https://nodejs.org/en/)
 
 #### Installation
-1.`npm install -g expo-cli`
+1. `npm install -g expo-cli`
 2. `cd ./early-pregnancy-risk/client/src/EarlyPregnancyRisk/`
 3. `npm install` 
 4. `npm start` / `expo start`
