@@ -1,5 +1,7 @@
 ### Json request from frontend to backend
+- Request type: POST
 
+Request data: 
 ```json
 {
 "age": int,
@@ -28,3 +30,7 @@
 "activity_stairs": bool,
 }
 ```
+
+### Response from backend to frontend
+
+The response from backend is based on the criteria found in [[the risk calculation site|Risk-Score-Calculations]]
