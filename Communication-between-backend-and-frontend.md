@@ -33,4 +33,4 @@ Request data:
 
 ### Response from backend to frontend
 
-The response from backend is based on the criteria found in [[the risk calculation site|Risk-Score-Calculations]]
+The response from backend is based on the criteria found in [[on risk calculation page|Risk-Score-Calculations]].
