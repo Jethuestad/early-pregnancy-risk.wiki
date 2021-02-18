@@ -1,4 +1,4 @@
-### Json request from frontend to backend
+### Json request from client to server
 - Request type: POST
 
 Request data: 
@@ -31,6 +31,6 @@ Request data:
 }
 ```
 
-### Response from backend to frontend
+### Response from server to client
 
-The response from backend is based on the criteria found in [[on risk calculation page|Risk-Score-Calculations]].
+The response from server is based on the criteria found in [[on risk calculation page|Risk-Score-Calculations]].
