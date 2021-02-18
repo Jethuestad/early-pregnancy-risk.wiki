@@ -7,7 +7,7 @@
 | Factor                                      | Range          | Points                            |
 | ------------------------------------------- | -------------- | --------------------------------- |
 | Age                                         | 15 to 50 years | < 25 = 0 \| 26-35 = 4 \| > 35 = 6 |
-| Parity                                      | 0 to 7         | > 2 = 2 (if parity > 0)           |
+| Parity (Number of children)                 | 0 to 7         | > 2 = 2 (if parity > 0)           |
 | History of GDM                              | yes / no       | yes = 15                          |
 | Congenital anomalies                        | yes / no       | yes = 5                           |
 | Stillbirth                                  | yes / no       | yes = 5                           |
