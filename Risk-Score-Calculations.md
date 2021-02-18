@@ -49,5 +49,5 @@
 | Low       | 0 to 5   |
 | Increased | 6 to 12  |
 | Moderate  | 13 to 20 |
-| High      | 20 to 29 |
+| High      | 21 to 29 |
 | Very High | over 30  |
