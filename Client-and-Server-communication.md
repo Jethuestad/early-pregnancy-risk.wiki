@@ -1,5 +1,6 @@
 ### Json request from client to server
 - Request type: POST
+- Endpoint: /calculate/
 
 Request data: 
 ```json
@@ -35,3 +36,23 @@ Request data:
 ### Response from server to client
 
 The response from server is based on the criteria found in [[on risk calculation page|Risk-Score-Calculations]].
+
+- "severity" is an integer between 0 - 4
+   - 0 Low, 1 Increased, 2 Moderate, 3 High, 4 Very High
+- "risk_score" is an integer representing the total amount of points added together (no known max)
+``` json
+{
+    "success": true,
+    "payload": {
+        "diabetes": {
+            "severity": int,
+            "risk_score": int
+        },
+        "diabetes1": {
+            "severity": int,
+            "risk_score": int
+        }
+    }
+}
+```
+
