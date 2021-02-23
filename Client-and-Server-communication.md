@@ -1,4 +1,30 @@
 ### Json request from client to server
+
+#### Standard success response
+This is how a successful response is formatted
+```json
+{
+    "success": true,
+    "payload": {
+       //Payload based on request
+    }
+}
+```
+
+#### Standard error response
+This is how an unsuccessful response is formatted
+```json
+{
+    "success": false,
+    "error": {
+        "Name": str,
+        "Message": str,
+        "Code": int
+    }
+}
+```
+
+#### Calculate risk scores
 - Request type: POST
 - Endpoint: /calculate/
 
