@@ -1,4 +1,4 @@
-### Json request from client to server
+### Standard responses from server
 
 #### Standard success response
 This is how a successful response is formatted
@@ -23,6 +23,7 @@ This is how an unsuccessful response is formatted
     }
 }
 ```
+### Endpoints
 
 #### Calculate risk scores
 - Request type: POST
