@@ -70,16 +70,18 @@ The response from server is based on the criteria found in [[on risk calculation
 ``` json
 {
     "success": true,
-    "payload": {
-        "diabetes": {
+    "payload": [
+        {
+            "risk_name": "diabetes",
             "severity": int,
             "risk_score": int
         },
-        "diabetes1": {
+        {
+            "risk_name": "stillbirth",
             "severity": int,
             "risk_score": int
-        }
-    }
+        },
+    ]
 }
 ```
 
