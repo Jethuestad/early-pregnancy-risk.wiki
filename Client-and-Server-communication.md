@@ -1,3 +1,4 @@
+## Risk calculation
 ### Standard responses from server
 
 #### Standard success response
@@ -85,3 +86,34 @@ The response from server is based on the criteria found in [[on risk calculation
 }
 ```
 
+## Factors (Questions)
+
+### Standard responses from server
+#### Standard success response
+This is how a successful response is formatted. (? means optional)
+```json
+{
+    "factors": [
+	{
+            "factor": string,
+        	"question": string,
+        	"answertype": string,
+        	"skippable": boolean,
+        	"maxdigits"?: int,
+        	"requirement"?: string,
+        	"subfactors"?: [
+            	    {},
+                    {},
+                    {},
+                ]
+        }
+    ]
+}
+```
+
+Requirements should have a syntax like: `comparator;value` such as `>;0`, `=;T`, `<=;5`, etc.
+
+| Comparator   | Value          |
+| ------------ | -------------- |
+| =            | `int` or `T/F` |
+| >, <, >=, <= | `int`          |
