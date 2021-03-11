@@ -7,8 +7,13 @@
    - Linux & MacOS: `source env/bin/activate`
 4. Install dependencies `pip3 install -r requirements.txt`
 5. Go to the **epr** folder: `cd epr`
-6. Synchronize the database `python3 manage.py migrate`
-7. The environment should now be working, use `python3 manage.py runserver` to start the server.
+6. Make migrations `python3 manage.py makemigrations`
+7. Synchronize the database `python3 manage.py migrate`
+8. Populate the database using the data.json fixture. Run the command `python3 manage.py loaddata ./epr/fixtures/data.json`
+    - Username: admin
+    - Password: admin
+9. The environment should now be working, use `python3 manage.py runserver` to start the server.
+    - Access the admin panel at http://127.0.0.1:8000/admin
 
 
 ### Endpoints
