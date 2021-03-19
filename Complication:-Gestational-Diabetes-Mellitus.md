@@ -1,4 +1,3 @@
-# Gestational Diabetes Mellitus 
 ## Which factors do we measure
 | Factor                                      | Range          | Points                            |
 | ------------------------------------------- | -------------- | --------------------------------- |
