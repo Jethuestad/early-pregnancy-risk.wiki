@@ -15,7 +15,7 @@
 8. Synchronize the database `python3 manage.py migrate`
 9. Populate the database using the data.json fixture. Run the command `python3 manage.py loaddata ./epr/fixtures/data.json`  
 10. The environment should now be working, use `python3 manage.py runserver` to start the server.
-    - Access the admin panel at http://127.0.0.1:8000/admin
+    - Access the admin panel at http://127.0.0.1:8000/
     - Username: admin
     - Password: w2frCKuXTZrjj5C
 
