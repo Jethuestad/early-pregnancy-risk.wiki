@@ -24,7 +24,9 @@ If the error `Could not load contenttypes.ContentType(pk=7): UNIQUE constraint f
 
 ### Creating new fixtures
 Use the function: `python3 manage.py dumpdata --indent=2 -v 2 -o data.json`
-This file should be placed inside the `fixtures` folder.
+This file should be placed inside the `fixtures` folder. 
+
+Before pushing the fixtures, you should rename all `"pk"` keys to `"id"` in the `contenttypes.contenttype` model manually.
 
 ### Endpoints
 Communication to the server is done by sending requests to various endpoints.
