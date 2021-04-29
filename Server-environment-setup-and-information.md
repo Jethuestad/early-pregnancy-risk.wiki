@@ -7,14 +7,24 @@
    - Linux & MacOS: `source env/bin/activate`
 4. Install dependencies `pip3 install -r requirements.txt`
 5. Go to the **epr** folder: `cd epr`
+6. Delete the file and folders underneath. This is because loading fixtures may not work.
+   - db.sqlite3
+   - /migrations
+   - /\_\_pycache\_\_
 6. Make migrations `python3 manage.py makemigrations`
 7. Synchronize the database `python3 manage.py migrate`
 8. Populate the database using the data.json fixture. Run the command `python3 manage.py loaddata ./epr/fixtures/data.json`
     - Username: admin
-    - Password: admin
+    - Password: w2frCKuXTZrjj5C
 9. The environment should now be working, use `python3 manage.py runserver` to start the server.
     - Access the admin panel at http://127.0.0.1:8000/admin
 
+### Errors during setup
+If the error `Could not load contenttypes.ContentType(pk=7): UNIQUE constraint failed: django_content_type.app_label, django_content_type.model` occurs, then you need to rename all `"pk"` keys to `"id"` in the `contenttypes.contenttype` model manually, this is done inside the `/fixtures/data.json` file. Should be around 15 keys.
+
+### Creating new fixtures
+Use the function: `python3 manage.py dumpdata --indent=2 -v 2 -o data.json`
+This file should be placed inside the `fixtures` folder.
 
 ### Endpoints
 Communication to the server is done by sending requests to various endpoints.
