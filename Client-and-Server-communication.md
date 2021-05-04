@@ -79,12 +79,14 @@ Communication to the server is done by sending requests to various endpoints.
         {
             "complication": "Gestational Diabetes Mellitus",
             "severity": 4,
+            "severity_str": "High",
             "risk_str": ">50 % of pregancies",
             "risk_score": 53
         },
         {
             "complication": "Gestational Diabetes Mellitus",
             "severity": 4,
+            "severity_str": "High",
             "risk_str": ">50 % of pregancies",
             "risk_score": 53
         }
