@@ -28,31 +28,6 @@ This file should be placed inside the `fixtures` folder.
 
 Before pushing the fixtures, you should rename all `"pk"` keys to `"id"` in the `contenttypes.contenttype` model manually.
 
-### Endpoints
-Communication to the server is done by sending requests to various endpoints.
-- **/calculate/<lang_code>**
-   - Methods: **POST**
-   - Response body:
-```json
-{
-    "success": true,
-    "payload": [
-        {
-            "complication": "Gestational Diabetes Mellitus",
-            "severity": 4,
-            "risk_str": ">50 % of pregancies",
-            "risk_score": 53
-        },
-        {
-            "complication": "Gestational Diabetes Mellitus",
-            "severity": 4,
-            "risk_str": ">50 % of pregancies",
-            "risk_score": 53
-        }
-    ]
-}
-```
-
 ### Exceptions
 We utilize custom exceptions on a granular level in order to make debugging easier
 | Status Code  | Status Name | Status Message  | Extra detail  |
