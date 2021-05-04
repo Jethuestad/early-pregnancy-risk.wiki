@@ -68,20 +68,26 @@ The response from server is based on the criteria found in [[on risk calculation
 - "severity" is an integer between 0 - 4
    - 0 Low, 1 Increased, 2 Moderate, 3 High, 4 Very High
 - "risk_score" is an integer representing the total amount of points added together (no known max)
-``` json
+Communication to the server is done by sending requests to various endpoints.
+- **/calculate/<lang_code>**
+   - Methods: **POST**
+   - Response body:
+```json
 {
     "success": true,
     "payload": [
         {
-            "risk_name": "diabetes",
-            "severity": int,
-            "risk_score": int
+            "complication": "Gestational Diabetes Mellitus",
+            "severity": 4,
+            "risk_str": ">50 % of pregancies",
+            "risk_score": 53
         },
         {
-            "risk_name": "stillbirth",
-            "severity": int,
-            "risk_score": int
-        },
+            "complication": "Gestational Diabetes Mellitus",
+            "severity": 4,
+            "risk_str": ">50 % of pregancies",
+            "risk_score": 53
+        }
     ]
 }
 ```
