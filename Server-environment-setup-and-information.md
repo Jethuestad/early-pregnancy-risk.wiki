@@ -5,6 +5,7 @@
    - Windows: `epr-env\Scripts\activate`
       - Note: If you're using PowerShell you have to [enable scripts](https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts).
    - Linux & MacOS: `source env/bin/activate`
+   - Ubuntu: `source epr-env/bin/activate`
 4. Install dependencies `pip3 install -r requirements.txt`
 5. Go to the **epr** folder: `cd epr`
 6. Delete the file and folders underneath. This is because loading fixtures may not work.
