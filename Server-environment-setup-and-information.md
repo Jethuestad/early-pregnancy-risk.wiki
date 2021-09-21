@@ -23,6 +23,8 @@
 ### Errors during setup
 If the error `Could not load contenttypes.ContentType(pk=7): UNIQUE constraint failed: django_content_type.app_label, django_content_type.model` occurs, then you need to rename all `"pk"` keys to `"id"` in the `contenttypes.contenttype` model manually, this is done inside the `/fixtures/data.json` file. Should be around 15 keys.
 
+If the error `Could not load epr.Language(pk=1): no such table: epr_language` occurs after the command `python3 manage.py migrate` (step 8), then you will have to use the command `python3 manage.py migrate --run-syncdb` instead.
+
 ### Creating new fixtures
 Use the function: `python3 manage.py dumpdata --indent=2 -v 2 -o data.json`
 This file should be placed inside the `fixtures` folder. 
